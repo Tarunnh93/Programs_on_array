@@ -1,0 +1,4 @@
+Question 2: Second Largest and Second Smallest Distinct Elements
+
+Find the second largest and second smallest distinct values in an array.
+Constraints: 2 <= N <= 1000; -10^9 <= arr[i] <= 10^9. At least two distinct values exist.

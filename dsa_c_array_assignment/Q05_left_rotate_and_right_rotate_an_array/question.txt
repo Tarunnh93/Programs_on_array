@@ -1,0 +1,4 @@
+Question 5: Left Rotate and Right Rotate an Array
+
+Rotate the array left and right by K positions. K may be larger than N.
+Constraints: 1 <= N <= 1000.

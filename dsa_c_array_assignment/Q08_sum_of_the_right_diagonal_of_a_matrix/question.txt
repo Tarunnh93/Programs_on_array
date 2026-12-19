@@ -1,0 +1,4 @@
+Question 8: Sum of the Right Diagonal of a Matrix
+
+Read an N x N matrix and calculate the sum of its right (secondary) diagonal, from top-right to bottom-left.
+Constraints: 1 <= N <= 100.

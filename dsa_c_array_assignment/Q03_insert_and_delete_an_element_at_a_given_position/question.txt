@@ -1,0 +1,4 @@
+Question 3: Insert and Delete an Element at a Given Position
+
+Insert an element at a 1-based position, then delete an element at a 1-based position from the updated array.
+Constraints: 1 <= N <= 99; insert position 1..N+1; delete position 1..N+1 after insertion.

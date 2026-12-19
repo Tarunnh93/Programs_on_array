@@ -1,0 +1,4 @@
+Question 9: Maximum Subarray Sum — Kadane's Algorithm
+
+Find the largest sum of any non-empty contiguous subarray.
+Constraints: 1 <= N <= 10^5; -10^4 <= arr[i] <= 10^4.

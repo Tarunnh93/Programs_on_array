@@ -1,0 +1,4 @@
+Question 10: Reverse an Array In-Place
+
+Reverse the array in-place using the two-pointer method.
+Constraints: 1 <= N <= 10^6; -10^9 <= arr[i] <= 10^9.

@@ -1,0 +1,4 @@
+Question 1: Remove Duplicate Elements from an Array
+
+Remove duplicate elements from an integer array while preserving the order of first occurrence.
+Constraints: 1 <= N <= 1000; -10^9 <= arr[i] <= 10^9.

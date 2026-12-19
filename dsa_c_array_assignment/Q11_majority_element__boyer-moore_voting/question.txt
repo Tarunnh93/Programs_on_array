@@ -1,0 +1,4 @@
+Question 11: Majority Element — Boyer-Moore Voting
+
+Find an element appearing more than floor(N/2) times; print -1 if no majority exists.
+Constraints: 1 <= N <= 10^5; -10^6 <= arr[i] <= 10^6.

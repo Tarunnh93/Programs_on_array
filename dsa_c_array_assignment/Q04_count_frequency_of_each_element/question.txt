@@ -1,0 +1,4 @@
+Question 4: Count Frequency of Each Element
+
+Print each distinct element and its frequency, in order of first appearance.
+Constraints: 1 <= N <= 1000; -10^9 <= arr[i] <= 10^9.
